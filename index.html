@@ -8,14 +8,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
     <!-- header -->
     <header>
         <div class="jumbotron">
-            <h1>Information Technology</h1>
-            <p>Information Technology (IT) atau Teknologi Informasi adalah bidang yang menggunakan komputer, perangkat lunak, jaringan, dan perangkat elektronik lainnya untuk memproses, menyimpan, melindungi, mentransmisikan, dan mengambil data secara aman</p>
-            <button class="btn btn-jumbo">Get Started >></button>
+            <h1 data-aos="fade-down" data-aos-duration="1000">Information Technology</h1>
+            <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50">Information Technology (IT) atau Teknologi Informasi adalah bidang yang menggunakan komputer, perangkat lunak, jaringan, dan perangkat elektronik lainnya untuk memproses, menyimpan, melindungi, mentransmisikan, dan mengambil data secara aman</p>
+            <button class="btn btn-jumbo" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50">Get Started >></button>
         </div>
 
         <nav>
@@ -31,21 +32,21 @@
     <main>
     <!-- content -->
     <div id="content">
-        <article id="algoritma" class="card">
+        <article id="algoritma" class="card" data-aos="fade-down" data-aos-duration="1000">
             <h2>Algoritma Pemrograman</h2>
             <img src="asset/img/article/algoritma_pemrograman.jpg"  class="featured-image" alt="algoritma">
             <p>Algoritma pemrograman adalah urutan langkah-langkah logis, terstruktur, dan sistematis yang digunakan untuk menyelesaikan suatu permasalahan dengan bantuan komputer atau melalui proses pemrograman. Algoritma menjadi dasar dalam pembuatan program karena berfungsi sebagai panduan berpikir sebelum kode ditulis.</p>
             <p>Dengan adanya algoritma, sebuah masalah dapat dipecahkan secara runtut, mulai dari menerima input, mengolah data melalui proses tertentu, hingga menghasilkan output yang diinginkan. Algoritma yang baik harus jelas, memiliki batas akhir, efisien, serta dapat dipahami dan dijalankan baik oleh manusia maupun komputer.</p>
         </article>
         
-        <article id="javascript" class="card">
+        <article id="javascript" class="card" data-aos="fade-up" data-aos-duration="1000">
             <h2>Javascript</h2>
             <img src="asset/img/article/javascript.jpg"  class="featured-image" alt="javascript">
             <p>JavaScript adalah bahasa pemrograman yang digunakan untuk membuat halaman website menjadi interaktif dan dinamis. Dengan JavaScript, sebuah website tidak hanya menampilkan teks atau gambar saja, tetapi juga bisa merespons aksi pengguna seperti klik tombol, mengisi form, menampilkan animasi, hingga berkomunikasi dengan server.</p>
             <p>JavaScript biasanya berjalan di dalam browser (seperti Chrome atau Firefox), tetapi juga bisa dijalankan di server menggunakan teknologi seperti Node.js. Dalam pengembangan web, JavaScript sering digunakan bersama HTML (sebagai struktur) dan CSS (sebagai tampilan) untuk membangun sebuah website yang lengkap.</p>
         </article>
 
-        <article id="python" class="card">
+        <article id="python" class="card" data-aos="fade-down" data-aos-duration="1000">
             <h2>Python</h2>
             <img src="asset/img/article/python.jpg" class="featured-image" alt="python">
             <p>Python adalah bahasa pemrograman tingkat tinggi, serbaguna (general-purpose), dan populer, yang dikenal karena sintaksisnya yang bersih, sederhana, dan mudah dibaca, mirip bahasa Inggris. Dibuat oleh Guido van Rossum dan dirilis pada 1991, Python bersifat open-source dan interpretatif, sering digunakan untuk pengembangan web, data science, machine learning, dan otomasi. </p>
@@ -157,5 +158,12 @@
             <p>Submission Dasar Pemrograman Web &#169; 2025, Muhammad Adjie Pradana</p>
     </footer>
     <!-- footer end -->
+
+    <!-- aos js -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init();
+    </script>
+    <!-- end aos js -->
 </body>
 </html>
